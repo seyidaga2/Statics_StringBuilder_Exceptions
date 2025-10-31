@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Statics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B010AA9E-CD30-4224-8F4F-DF83571EC705}|Statics\\Statics.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\statics\\statics\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B010AA9E-CD30-4224-8F4F-DF83571EC705}|Statics\\Statics.csproj|solutionrelative:statics\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B010AA9E-CD30-4224-8F4F-DF83571EC705}|Statics\\Statics.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\statics\\statics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B010AA9E-CD30-4224-8F4F-DF83571EC705}|Statics\\Statics.csproj|solutionrelative:statics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Statics\\Statics\\Helper.cs",
+              "RelativeDocumentMoniker": "Statics\\Helper.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Statics\\Statics\\Helper.cs",
+              "RelativeToolTip": "Statics\\Helper.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAADwv0kAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T02:26:30.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Statics\\Statics\\Program.cs",
+              "RelativeDocumentMoniker": "Statics\\Program.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Statics\\Statics\\Program.cs",
+              "RelativeToolTip": "Statics\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T02:23:22.706Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

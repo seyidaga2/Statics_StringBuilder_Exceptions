@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Statics", "Statics\Statics.csproj", "{B010AA9E-CD30-4224-8F4F-DF83571EC705}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B010AA9E-CD30-4224-8F4F-DF83571EC705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B010AA9E-CD30-4224-8F4F-DF83571EC705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B010AA9E-CD30-4224-8F4F-DF83571EC705}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B010AA9E-CD30-4224-8F4F-DF83571EC705}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B647E631-4BEA-4B6E-AF1A-9F4A77A0579C}
+	EndGlobalSection
+EndGlobal

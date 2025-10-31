@@ -1,0 +1,15 @@
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\bin\Debug\net8.0\Statics.exe
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\bin\Debug\net8.0\Statics.deps.json
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\bin\Debug\net8.0\Statics.runtimeconfig.json
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\bin\Debug\net8.0\Statics.dll
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\bin\Debug\net8.0\Statics.pdb
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.AssemblyInfoInputs.cache
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.AssemblyInfo.cs
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.csproj.CoreCompileInputs.cache
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.sourcelink.json
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.dll
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\refint\Statics.dll
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.pdb
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\Statics.genruntimeconfig.cache
+C:\Users\seyid\OneDrive\Desktop\CodeAcademy\Statics\Statics\obj\Debug\net8.0\ref\Statics.dll
